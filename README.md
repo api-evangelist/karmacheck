@@ -74,15 +74,15 @@ Everything profiled for KarmaCheck is published on APIs.io rather than in this r
 
 ### APIs (9)
 
-- [KarmaCheck Authentication API](https://apis.io/apis/karmacheck/karmacheck-authentication-api/) — The Authentication API from KarmaCheck — 1 operation(s) for authentication.
-- [KarmaCheck Candidate onboarding API](https://apis.io/apis/karmacheck/karmacheck-candidate-onboarding-api/) — The Candidate onboarding API from KarmaCheck — 20 operation(s) for candidate onboarding.
-- [KarmaCheck Case API](https://apis.io/apis/karmacheck/karmacheck-case-api/) — The Case API from KarmaCheck — 2 operation(s) for case.
-- [KarmaCheck Cases API](https://apis.io/apis/karmacheck/karmacheck-cases-api/) — The Cases API from KarmaCheck — 22 operation(s) for cases.
-- [KarmaCheck Packages API](https://apis.io/apis/karmacheck/karmacheck-packages-api/) — The Packages API from KarmaCheck — 4 operation(s) for packages.
-- [KarmaCheck Secure documents API](https://apis.io/apis/karmacheck/karmacheck-secure-documents-api/) — The Secure documents API from KarmaCheck — 6 operation(s) for secure documents.
-- [KarmaCheck Services API](https://apis.io/apis/karmacheck/karmacheck-services-api/) — The Services API from KarmaCheck — 5 operation(s) for services.
-- [KarmaCheck Users API](https://apis.io/apis/karmacheck/karmacheck-users-api/) — The Users API from KarmaCheck — 1 operation(s) for users.
-- [KarmaCheck Verification Book API](https://apis.io/apis/karmacheck/karmacheck-verification-book-api/) — The Verification Book API from KarmaCheck — 1 operation(s) for verification book.
+- [KarmaCheck Authentication API](https://apis.io/apis/karmacheck/karmacheck-authentication-api/) — The Authentication API from KarmaCheck, covering authentication operations on api.karmacheck.io.
+- [KarmaCheck Candidate onboarding API](https://apis.io/apis/karmacheck/karmacheck-candidate-onboarding-api/) — The Candidate onboarding API from KarmaCheck, covering candidate onboarding operations on api.karmacheck.io.
+- [KarmaCheck Case API](https://apis.io/apis/karmacheck/karmacheck-case-api/) — The Case API from KarmaCheck, covering case operations on api.karmacheck.io.
+- [KarmaCheck Cases API](https://apis.io/apis/karmacheck/karmacheck-cases-api/) — The Cases API from KarmaCheck, covering cases operations on api.karmacheck.io.
+- [KarmaCheck Packages API](https://apis.io/apis/karmacheck/karmacheck-packages-api/) — The Packages API from KarmaCheck, covering packages operations on api.karmacheck.io.
+- [KarmaCheck Secure documents API](https://apis.io/apis/karmacheck/karmacheck-secure-documents-api/) — The Secure documents API from KarmaCheck, covering secure documents operations on api.karmacheck.io.
+- [KarmaCheck Services API](https://apis.io/apis/karmacheck/karmacheck-services-api/) — The KarmaCheck Services API lists the services available to an account and serves the professional license and certification (CPLC) catalog used for…
+- [KarmaCheck Users API](https://apis.io/apis/karmacheck/karmacheck-users-api/) — The Users API from KarmaCheck, covering users operations on api.karmacheck.io.
+- [KarmaCheck Verification Book API](https://apis.io/apis/karmacheck/karmacheck-verification-book-api/) — The Verification Book API from KarmaCheck, covering verification book operations on api.karmacheck.io.
 
 ### Published properties
 
@@ -143,11 +143,20 @@ Linked-data contexts for the provider's vocabulary.
 
 - [Karmacheck Context](https://apis.io/jsonld/karmacheck/karmacheck-context/)
 
-#### Overlays (1)
+#### Overlays (10)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
 - [KarmaCheck Api Overlay](https://apis.io/overlays/karmacheck/karmacheck-api-overlay/)
+- [KarmaCheck Authentication Api Phrasing Overlay](https://apis.io/overlays/karmacheck/karmacheck-authentication-api-phrasing-overlay/)
+- [KarmaCheck Candidate Onboarding Api Phrasing Overlay](https://apis.io/overlays/karmacheck/karmacheck-candidate-onboarding-api-phrasing-overlay/)
+- [KarmaCheck Case Api Phrasing Overlay](https://apis.io/overlays/karmacheck/karmacheck-case-api-phrasing-overlay/)
+- [KarmaCheck Cases Api Phrasing Overlay](https://apis.io/overlays/karmacheck/karmacheck-cases-api-phrasing-overlay/)
+- [KarmaCheck Packages Api Phrasing Overlay](https://apis.io/overlays/karmacheck/karmacheck-packages-api-phrasing-overlay/)
+- [KarmaCheck Secure Documents Api Phrasing Overlay](https://apis.io/overlays/karmacheck/karmacheck-secure-documents-api-phrasing-overlay/)
+- [KarmaCheck Services Api Phrasing Overlay](https://apis.io/overlays/karmacheck/karmacheck-services-api-phrasing-overlay/)
+- [KarmaCheck Users Api Phrasing Overlay](https://apis.io/overlays/karmacheck/karmacheck-users-api-phrasing-overlay/)
+- [KarmaCheck Verification Book Api Phrasing Overlay](https://apis.io/overlays/karmacheck/karmacheck-verification-book-api-phrasing-overlay/)
 
 #### Governance rules (1)
 
@@ -195,23 +204,23 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 49.3** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 58.6** — strong · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 75.0 |
-| Contract quality | 61.0 |
-| Contract governance | 18.2 |
-| Operational transparency | 23.7 |
+| Discoverability | 76.7 |
+| Contract quality | 82.4 |
+| Contract governance | 35.6 |
+| Operational transparency | 21.4 |
 | Developer ergonomics | 66.1 |
-| Access clarity | 35.5 |
+| Access clarity | 48.9 |
 
-**Agent readiness 54.1** — agent-ready (gated down from agent-native)
+**Agent readiness 55.0** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | — |
+| Agentic Access | derived (partial credit) |
 | Reversibility Documented | verified |
 | MCP Server | documented (partial credit) |
 | Auth Clarity | served (partial credit) |
@@ -219,7 +228,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | documented (partial credit) |
 | OpenAPI Examples | verified |
 | Rate Limit Signal | documented (partial credit) |
-| Event Surface Described | yes |
+| Event Surface Described | verified |
 | Agent Skills | derived (partial credit) |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -231,8 +240,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 23.4** — Health
+**Regulatory alignment 18.8** — Health
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/karmacheck/](https://apis.io/providers/karmacheck/).
 
